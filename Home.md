@@ -44,23 +44,12 @@ size_z = 30
 exhaustiveness = 100  
 num_modes = 20  
   
-9. Una vez que se genero el grid se procede a guardar los residuos seleccionados como flexibles esto se hace en el menu flexible residues y ah ́ı se escoge la opcion choose torsions in currently selected residues, esto le dice al programa que los residuos seleccionados van a ser flexibles. Una vez que se hizo esto en el mismo menu se escoge la opci ́on output y ah ́ı se selecciona guardar la parte flexible que corresponde a los residuos seleccionados y la parte r ́ıgida que corresponde al resto de la enzima.
+9. Ahora vamos a trabajar con el sustrato, se abre el sustrato en formato pdb y se visualiza para estudiar que sea quımicamente coherente.  `File->readMolecule->mysubstrate`  
+  
+10. Enseguida se le agregan los hidrogenos polares como se hizo en el caso de la enzima.  
 
-10. Ahora vamos a trabajar con el sustrato, se abre el sustrato en formato
-pdb y se visualiza para estudiar que sea qu ́ımicamente coherente.
-
-11. Enseguida se le agregan los hidr ́ogenos polares como se hizo en el caso de
-la enzima.
-12. Una vez que se tienen los hidr ́ogenos polares entramos al men ́
-u ligand y
-ah ́ı en la opci ́
-on input se escoge la mol ́ecula que corresponde al sustrato.
-13. Ya que se escogi ́
-o el sustrato se escoge la opci ́on torsion tree −→ set
-number of torsions y ah ́ı el programa escoge un n ́
-umero de torsiones au-
-tom ́
-aticamente, en este caso es suficiente para nosotros.
+12. Una vez que se tienen los hidr ́ogenos polares entramos al menu ligand y ahı en la opcion input se escoge la molecula que corresponde al sustrato.
+`ligand->input->chose->select->add`
+13. Ya que se escogio el sustrato se escoge la opcion 1
+`ligand-> torsion tree → set number of torsions->dismiss` y ahı el programa escoge un numero de torsiones automaticamente, en este caso es suficiente para nosotros.    
 14. Finalmente se guarda el sustrato como un archivo pdbqt.
-u grid box
-que corresponde al tam
