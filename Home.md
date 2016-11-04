@@ -53,3 +53,23 @@ num_modes = 20
 13. Ya que se escogio el sustrato se escoge la opcion 1
 `ligand-> torsion tree → set number of torsions->dismiss` y ahı el programa escoge un numero de torsiones automaticamente, en este caso es suficiente para nosotros.    
 14. Finalmente se guarda el sustrato como un archivo pdbqt.
+
+## 2 Ejecucion del autodock vina  
+1. Una vez que se tienen tanto la enzima como el sustrato preparados en
+formato pdbqt, se crea un archivo .txt, que contiene las dimensiones de la
+caja que se utilizo.
+2. Una vez que se tiene el archivo, tradicionalmente nombrado config.txt, se
+crea una carpeta y se pone dentro de ella el archivo .txt, el sustrato, la
+enzima y el ejecutable.
+3. El programa se corre utilizando la siguiente orden: ./vina –config con-
+fig.txt –log log.txt
+4. Una vez que se corre el programa se genera un archivo out.pdbqt que con-
+tiene todas las posibles conformaciones del sustrato, ordenadas de mayor
+afinidad a menor afinidad.
+5. Los resultados se pueden visualizar utilizando el programa AutodockTools
+en el men ́
+u Analyze −→ Dockings −→ Open autodock vina result y ah ́ı
+se pueden visualizar las diferentes conformaciones del sustrato que se en-
+cuentran en el archivo out.pdbqt, est ́an ordenadas por afinidad, siendo
+la primera la conformaci ́on m ́as af ́ın al sitio activo de la enzima. Los
+resultados se pueden visualizar utilizando tambi ́en el programa Pymol.
