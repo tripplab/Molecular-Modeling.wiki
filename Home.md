@@ -28,9 +28,10 @@ ah ı se selecciona la mol ecula que corresponde a la enzima. Una vez que se sel
 `view-> show box as lines` La caja debe envolver todos los residuos marcados si no es así debe moverse hasta que esto suceda.  
 
 8. Se recomienda guardar los datos que se generar en el submenu grid box que corresponde al tamaño de la caja y la orientacion de esta, se van a necesitar mas tarde. (X_center, y_Center, Z_center). Esta información se guarda en un archivo de configuración.
-receptor = 10712.pdbqt  ## Enzyme  
-ligand = PRA_polar.pdbqt  ##Substrate  
-out = out.pdbqt  ## out file  
+  
+receptor = 10712.pdbqt ## Enzyme  
+ligand = PRA_polar.pdbqt ##Substrate  
+out = out.pdbqt ## out file  
   
 center_x = 55.78  
 center_y = 48.973  
