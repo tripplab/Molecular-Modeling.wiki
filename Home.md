@@ -8,35 +8,25 @@ que se pretenden estudiar en formato pdb.
 2. Una vez que se tienen las estructuras en formato pdb, se abren los archivos
 utilizando el programa AutodockTools este programa permite la preparaci ́on
 de los archivos de entrada para poder realizar el docking molecular.  
+
 3. Se va a trabajar primero con la enzima, se abre el archivo pdb que corresponde a esta y enseguida se le agregan los hidrogenos polares utilizando el menu  
-`Edit → hidrogens → add → polar only.  
+`Edit → hidrogens → add → polar only`  
 
 3.1 Si no se sabe el sitio activo de la enzima con hidrógenos polares, esta se carga y se manda a [CASTp](http://sts.bioe.uic.edu/castp/) de donde se seleccionará el poket con más volúmen.    
 
-###4. Si se tienen previamente identificados los residuos que corresponden al sitio
-activo o que sean de importancia para la formaci ́on del complejo enzima-
-sustrato se seleccionan utilizando AutodockTools. Con el prop ́osito de
-permitir su movimiento si es de nuestro inter ́es.
-###5. Para seleccionar los residuos se utiliza el menu  
-`select → select from string→ en la seccion de residuo se coloca el nombre y el n ́
-umero de residuo(ej.SER80 todo en mayuscula).  
+4. Si se tienen previamente identificados los residuos que corresponden al sitio
+activo o que sean de importancia para la formacion del complejo enzima-sustrato se seleccionan utilizando AutodockTools. Con el prop osito de permitir su movimiento si es de nuestro interes.  
 
-6. Una vez que se tienen seleccionados todos los residuos se procede a generar
-el grid donde el sustrato va a buscar unirse. Esto se hace en el men ́
-u grid
-−→ Macromolecule −→ ah ́ı se selecciona la mol ́ecula que corresponde a la
-enzima. Una vez que se selecciona la enzima se abre entra al submen ́
-u grid
-box, aparece un cubo el cual se debe utiliza como el espacio tridimensional
-donde el residuo va a buscar unirse a la enzima.
-7. En ese men ́
-u el spacing se pone en 1.000 y a partir de ah ́ı se va cambiando
-el tama ̃
-no de la caja en los 3 ejes y tambi ́en se puede centrar la caja en
-los tres ejes. Al final la caja debe incluir dentro de ella todos los residuos
-seleccionados como importantes. Se recomienda que el tama ̃
-no de la caja
-no exceda los 30x30x30.
+5. Para seleccionar los residuos se utiliza el menu  
+`select → select from string→` en la seccion de residuo se coloca el nombre y el numero de residuo(ej.SER80 todo en mayuscula).  
+
+6. Una vez que se tienen seleccionados todos los residuos se procede a generar el grid donde el sustrato va a buscar unirse. Esto se hace en el menu 
+`grid→ Macromolecule → my enzyme`  
+ah ı se selecciona la mol ecula que corresponde a la enzima. Una vez que se selecciona la enzima se abre entra al submenu grid box, aparece un cubo el cual se debe utiliza como el espacio tridimensional donde el residuo va a buscar unirse a la enzima. 
+
+7. En ese menu el spacing se pone en 1.000A° y a partir de ahı se va cambiando el tamaño de la caja en los 3 ejes y tambi ́en se puede centrar la caja en los tres ejes. Al final la caja debe incluir dentro de ella todos los residuos seleccionados como importantes. Se recomienda que el tamaño de la caja no exceda los 30x30x30. 
+`view-> show box as lines` La caja debe envolver todos los residuos marcados si no es así debe moverse hasta que esto suceda.  
+
 8. Se recomienda guardar los datos que se generar en el submen ́
 u grid box
 que corresponde al tama ̃
