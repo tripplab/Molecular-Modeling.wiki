@@ -15,7 +15,9 @@ de los archivos de entrada para poder realizar el docking molecular.
 3. Se va a trabajar primero con la enzima, se abre el archivo pdb que corre-
 sponde a esta y enseguida se le agregan los hidr ́ogenos polares utilizando
 el men ́
-u Edit −→ hidrogens −→ add y se selecciona la opci ́on polar only.
+u Edit −→ hidrogens −→ add y se selecciona la opci ́on polar only.  
+3.1 La enzima con hidrógenos polares se carga y se manda a [CASTp,http://sts.bioe.uic.edu/castp/].  
+
 4. Si se tienen previamente identificados los residuos que corresponden al sitio
 activo o que sean de importancia para la formaci ́on del complejo enzima-
 sustrato se seleccionan utilizando AutodockTools. Con el prop ́osito de
