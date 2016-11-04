@@ -1,34 +1,26 @@
-Gu ́ıa para realizar Docking prote ́ına-sustrato
-utilizando autodock vina
-Juan Juli ́an Santoyo Flores
-February 2, 2016
-1
-Instrucciones de preparaci ́
-on
-Instrucciones de preparaci ́
-on
-1. En primer lugar se tiene que tener la estructura de la enzima y el sustrato
-que se pretenden estudiar en formato pdb.
+#Guıa para realizar Docking proteina-sustrato utilizando autodock vina  
+Juan Juli ́an Santoyo Flores  
+February 2, 2016  
+##Instrucciones de preparacion  
+###1. En primer lugar se tiene que tener la estructura de la enzima y el sustrato
+que se pretenden estudiar en formato pdb.  
+
 2. Una vez que se tienen las estructuras en formato pdb, se abren los archivos
 utilizando el programa AutodockTools este programa permite la preparaci ́on
-de los archivos de entrada para poder realizar el docking molecular.
-3. Se va a trabajar primero con la enzima, se abre el archivo pdb que corre-
-sponde a esta y enseguida se le agregan los hidr ́ogenos polares utilizando
-el men ́
-u Edit −→ hidrogens −→ add y se selecciona la opci ́on polar only.  
-3.1 La enzima con hidrógenos polares se carga y se manda a [CASTp,http://sts.bioe.uic.edu/castp/].  
+de los archivos de entrada para poder realizar el docking molecular.  
+3. Se va a trabajar primero con la enzima, se abre el archivo pdb que corresponde a esta y enseguida se le agregan los hidrogenos polares utilizando el menu  
+`Edit → hidrogens → add → polar only.  
 
-4. Si se tienen previamente identificados los residuos que corresponden al sitio
+3.1 Si no se sabe el sitio activo de la enzima con hidrógenos polares, esta se carga y se manda a [CASTp](http://sts.bioe.uic.edu/castp/) de donde se seleccionará el poket con más volúmen.    
+
+###4. Si se tienen previamente identificados los residuos que corresponden al sitio
 activo o que sean de importancia para la formaci ́on del complejo enzima-
 sustrato se seleccionan utilizando AutodockTools. Con el prop ́osito de
 permitir su movimiento si es de nuestro inter ́es.
-5. Para seleccionar los residuos se utiliza el men ́
-u select −→ select from string
-−→ en la secci ́
-on de residuo se coloca el nombre y el n ́
-umero de residuo(ej.
-SER80 todo en may ́
-uscula).
+###5. Para seleccionar los residuos se utiliza el menu  
+`select → select from string→ en la seccion de residuo se coloca el nombre y el n ́
+umero de residuo(ej.SER80 todo en mayuscula).  
+
 6. Una vez que se tienen seleccionados todos los residuos se procede a generar
 el grid donde el sustrato va a buscar unirse. Esto se hace en el men ́
 u grid
