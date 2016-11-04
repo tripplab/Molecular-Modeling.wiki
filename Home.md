@@ -1,8 +1,8 @@
 #Guıa para realizar Docking proteina-sustrato utilizando autodock vina  
 Juan Juli ́an Santoyo Flores  
 February 2, 2016  
-##Instrucciones de preparacion  
-###1. En primer lugar se tiene que tener la estructura de la enzima y el sustrato
+Instrucciones de preparacion  
+1. En primer lugar se tiene que tener la estructura de la enzima y el sustrato
 que se pretenden estudiar en formato pdb.  
 
 2. Una vez que se tienen las estructuras en formato pdb, se abren los archivos
@@ -27,22 +27,10 @@ ah ı se selecciona la mol ecula que corresponde a la enzima. Una vez que se sel
 7. En ese menu el spacing se pone en 1.000A° y a partir de ahı se va cambiando el tamaño de la caja en los 3 ejes y tambi ́en se puede centrar la caja en los tres ejes. Al final la caja debe incluir dentro de ella todos los residuos seleccionados como importantes. Se recomienda que el tamaño de la caja no exceda los 30x30x30. 
 `view-> show box as lines` La caja debe envolver todos los residuos marcados si no es así debe moverse hasta que esto suceda.  
 
-8. Se recomienda guardar los datos que se generar en el submen ́
-u grid box
-que corresponde al tama ̃
-no de la caja y la orientaci ́on de esta, se van a
-necesitar mas tarde.
+8. Se recomienda guardar los datos que se generar en el submenu grid box que corresponde al tamaño de la caja y la orientacion de esta, se van a necesitar mas tarde. (X_center, y_Center, Z_center)
 
-Una vez que se genero el grid se procede a guardar los residuos selecciona-
-dos como flexibles esto se hace en el men ́
-u flexible residues y ah ́ı se escoge
-la opci ́
-on choose torsions in currently selected residues, esto le dice al pro-
-grama que los residuos seleccionados van a ser flexibles. Una vez que se
-hizo esto en el mismo men ́
-u se escoge la opci ́on output y ah ́ı se selecciona
-guardar la parte flexible que corresponde a los residuos seleccionados y la
-parte r ́ıgida que corresponde al resto de la enzima.
+9. Una vez que se genero el grid se procede a guardar los residuos seleccionados como flexibles esto se hace en el menu flexible residues y ah ́ı se escoge la opcion choose torsions in currently selected residues, esto le dice al programa que los residuos seleccionados van a ser flexibles. Una vez que se hizo esto en el mismo menu se escoge la opci ́on output y ah ́ı se selecciona guardar la parte flexible que corresponde a los residuos seleccionados y la parte r ́ıgida que corresponde al resto de la enzima.
+
 10. Ahora vamos a trabajar con el sustrato, se abre el sustrato en formato
 pdb y se visualiza para estudiar que sea qu ́ımicamente coherente.
 11. Enseguida se le agregan los hidr ́ogenos polares como se hizo en el caso de
