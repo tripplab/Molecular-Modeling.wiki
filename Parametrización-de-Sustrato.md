@@ -4,12 +4,16 @@ a cabo la parametrización de compuestos que no se encuentra parametrizados en e
 fuerza de Charmm que fue el seleccionado para trabajar en este proyecto. Se utilizo la versión
 4.6.3 de gromacs y el servidor swissparam para generar la topología de las moléculas nuevas. A
 continuación se presenta el procedimiento en una serie de puntos.  
-1.Guía 1  
+## Guía 1  
 1. En primer lugar, usando esta metodología se requiere una estructura que se encuentra
 parametrizada dentro del campo de fuerza de Charmm, la estructura debe estar en formato
-pdb. Si la molécula esta cristalizada se deben retirar los residuos de “HOH”, enseguida
-usamos el siguiente comando pdb2gmx − f 1AKI.pdb − water spce − o lyso.pdb
-pdb2gmx.- Este programa lee un archivo .pdb o .gro, después lee archivos de base de datos,
+pdb. 
+  
+Si la molécula esta cristalizada se deben retirar los residuos de “HOH”, enseguida
+usamos el siguiente comando 
+`pdb2gmx − f 1AKI.pdb − water spce − o lyso.pdb`  
+  
+`pdb2gmx.-` Este programa lee un archivo .pdb o .gro, después lee archivos de base de datos,
 agrega hidrógenos a la molécula y genera coordenadas en gromacs, opcionalmente en .pdb
 y una topología en formato gromacs. Estos archivos pueden ser usados posteriormente para
 generar un archivo de entrada de una dinámica.  
@@ -17,7 +21,7 @@ generar un archivo de entrada de una dinámica.
 `-f=` indica que se tiene que procesar un input, en este caso el .pdb.  
 `-o=` nos indica que va a generar un archivo de salida en este caso en .pdb, aunque también
 lo puede generar en .gro.
--water= Nos indica el tipo de modelo de solvente que se va a utilizar, en este caso fue el
+`-water=` Nos indica el tipo de modelo de solvente que se va a utilizar, en este caso fue el
 modelo spce.  
   
 2. Posteriormente se tiene que conseguir la estructura en formato .pdb de la molécula que
@@ -39,14 +43,13 @@ gamos el nombre PRA.
 5. En este paso definimos la caja, la cual va a ser llenada con solvente. Se utiliza el siguiente
 comando:  
 `editconf − f lyso.pdb − o boxed.pdb − c − d 1,0 − bt cubic`  
-(1)  
--c= Esta opción centra la prote ́ına en la caja y la coloca al menos 1.0 nm del borde de la
+`-c=` Esta opción centra la prote ́ına en la caja y la coloca al menos 1.0 nm del borde de la
 caja(-d 1.0)  
--bt cubic= El tipo de caja se define como cubica.  
+`-bt cubic=` El tipo de caja se define como cubica.  
+  
 6. Ahora llenamos la caja con solvente usando el siguiente comando:  
 genbox − cp boxed.pdb − cs spc216.gro − o lyso s ol.pdb − p topol.top  
-
-(2)-cp= Nos dice que se utiliza la configuración de la prote ́ına que esta contenida en el archivo
+`-cp=` Nos dice que se utiliza la configuración de la prote ́ına que esta contenida en el archivo
 boxed.pdb.
 `-cs=` La configuración del solvente es spc216 la cual es un modelo genérico equilibrado de
 tres puntos de solvente.  
