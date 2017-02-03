@@ -48,46 +48,40 @@ genbox − cp boxed.pdb − cs spc216.gro − o lyso s ol.pdb − p topol.top
 
 (2)-cp= Nos dice que se utiliza la configuración de la prote ́ına que esta contenida en el archivo
 boxed.pdb.
--cs= La configuración del solvente es spc216 la cual es un modelo genérico equilibrado de
+`-cs=` La configuración del solvente es spc216 la cual es un modelo genérico equilibrado de
 tres puntos de solvente.  
+  
 7. El siguiente paso consiste en agregar iones al sistema, debido a que la prote ́ına tiene carga.
 En este caso la lysosima tiene una carga neta de +8e, pero el sustrato PRA tiene una carga
 de -4, por el momento yo supongo que me queda una carga neta de +4 por lo que debo
 agregar cuatro iones con carga negativa para estabilizar la carga del sistema. Para agregar
 los iones se tiene que generar una archivo con extensión .tpr(Se debe tener cuidado que en
 el archivo topol.top coincidan la molécula de que se tiene en la sección donde se nombran
-en la secci ́
-on de moléculas y el archivo .itp y se utiliza el siguiente comando:
-grompp − f ions.mdp − c lyso s ol.pdb − p topol.top − o ions.tpr − maxwarn 32
--maxwarn= Es un comando que funciona para permitir un n ́
-umero de advertencias posibles
-durante el procesamiento de un input. No se utiliza formalmente y puede generar sistemas
-2inestables.
+en la sección de moléculas y el archivo .itp y se utiliza el siguiente comando:  
+`grompp − f ions.mdp − c lyso s ol.pdb − p topol.top − o ions.tpr − maxwarn 32`
+`-maxwarn=` Es un comando que funciona para permitir un número de advertencias posibles durante el procesamiento de un input. No se utiliza formalmente y puede generar sistemas inestables.  
+  
 8. Una vez que tenemos el archivo .tpr podemos agregar los iones al sistema se utiliza el
-siguiente comando:
-genion − s ions.tpr − o lyso s olv i ons.pdb − p topol.top − pname N A − nname CL − nn 4
-(3)
--s= Nos indica que utiliza el archivo .tpr como input
--p= Procesa la topolog ́ıa (-p) para reflejar la remoción de moléculas de agua y adición de
-iones.
--pname y -nname= Define los nombres de los iones tanto positivos como negativos.
+siguiente comando:  
+`genion − s ions.tpr − o lyso s olv i ons.pdb − p topol.top − pname N A − nname CL − nn 4`  
+`-s=` Nos indica que utiliza el archivo .tpr como input
+`-p=` Procesa la topolog ́ıa (-p) para reflejar la remoción de moléculas de agua y adición de
+iones.  
+`-pname` y `-nname=` Define los nombres de los iones tanto positivos como negativos.  
+  
 9. Ahora ya tenemos un sistema solvatado con carga neutral, antes de iniciar la dinámica de-
 bemos asegurarnos que el sistema no tiene conflictos estericos o una geometr ́ıa inapropiada.
 La estructura se relaja a través de un proceso de minimización de energ ́ıa. Tenemos que
-generar un archivo .tpr utilizando el siguiente comando:
-grompp − f minim.mdp − c 1AKI s olv i ons.gro − p topol.top − o em.tpr
-(4)
-y se corre con el comando:
-mdrun − v − def f nm em.tpr
-(5)
--v= Este comando sirve para ver que pasa en cada paso del cálculo.
-10. La minimizaci ́
-on de la energ ́ıa asegura que tenemos un estructura inicial razonable, en
-términos de la orientaci ́
-on de la geometr ́ıa y solvente. Para llevar a cabo una dinámica
-real debemos equilibrar el solvente y los iones alrededor de la prote ́ına. La dinámica no se
+generar un archivo .tpr utilizando el siguiente comando:  
+`grompp − f minim.mdp − c 1AKI s olv i ons.gro − p topol.top − o em.tpr` 
+y se corre con el comando:  
+`mdrun − v − def f nm em.tpr`  
+`-v=` Este comando sirve para ver que pasa en cada paso del cálculo.  
+
+10. La minimización de la energía asegura que tenemos un estructura inicial razonable, en
+términos de la orientación de la geometría y solvente. Para llevar a cabo una dinámica
+real debemos equilibrar el solvente y los iones alrededor de la proteína. La dinámica no se
 puede llevar a cabo en este momento ya que el sistema puede colapsar, esto se debe a que
 el solvente esta optimizado con el mismo y no necesariamente con el soluto. El proceso de
 equilibrar el sistema se lleva a cabo en dos fases. La primera se conduce bajo un ensamble
-nvt(donde son constantes el n ́
-umero de part ́ıculas, volumen y temperatura).
+nvt(donde son constantes el número de partículas, volumen y temperatura).  
