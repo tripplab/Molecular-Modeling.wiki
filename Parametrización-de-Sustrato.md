@@ -18,42 +18,38 @@ generar un archivo de entrada de una dinámica.
 `-o=` nos indica que va a generar un archivo de salida en este caso en .pdb, aunque también
 lo puede generar en .gro.
 -water= Nos indica el tipo de modelo de solvente que se va a utilizar, en este caso fue el
-modelo spce.
+modelo spce.  
+  
 2. Posteriormente se tiene que conseguir la estructura en formato .pdb de la molécula que
-se quiere par ́
-ametrizar, en este caso se utilizo la estructura que se consigue utilizando la
-aplicaci ́
-on web del programa MATCH, la cual genera una estructura compatible con el
-formato charmm. Esta estructura se pega en la que genero el programa pdb2gmx en es-
-te caso llamada lyso.pdb y se visualiza con vmd para revisar si la nueva estructura aparece.
+se quiere parametrizar, en este caso se utilizo la estructura que se consigue utilizando la
+aplicación web del programa MATCH, la cual genera una estructura compatible con el
+formato charmm. Esta estructura se pega en la que genero el programa pdb2gmx en este caso llamada lyso.pdb y se visualiza con vmd para revisar si la nueva estructura aparece.  
+  
 3. Una vez que se tienen las dos estructuras en un solo archivo, se requiere la topolog ́ıa de
-la estructura que se desea par ́
-ametrizar, esta topolog ́ıa es un archivo .itp que se consigue
+la estructura que se desea parametrizar, esta topología es un archivo .itp que se consigue
 del servidor de swissparam, una vez que tenemos este archivo tenemos que generar otro
-archivo en el que solo se encuentren las “positions restrains”.
-14. Una vez que tenemos los dos archivos modificamos el archivo topol.top, en este archivo
-en la parte de arriba en la secci ́
-on de include forcefield parameters, agregamos el archivo
-PRA.itp, y en la secci ́
-on de abajo antes de include water topology, incluimos el archivos
+archivo en el que solo se encuentren las “positions restrains”.  
+
+4. Una vez que tenemos los dos archivos modificamos el archivo topol.top, en este archivo
+en la parte de arriba en la sección de include forcefield parameters, agregamos el archivo
+PRA.itp, y en la sección de abajo antes de include water topology, incluimos el archivos
 PRA2.itp que solo contiene las positions restrains. Finalmente en el sección molecules agre-
-gamos el nombre PRA.
+gamos el nombre PRA.  
+  
 5. En este paso definimos la caja, la cual va a ser llenada con solvente. Se utiliza el siguiente
-comando:
-editconf − f lyso.pdb − o boxed.pdb − c − d 1,0 − bt cubic
-(1)
--c= Esta opci ́
-on centra la prote ́ına en la caja y la coloca al menos 1.0 nm del borde de la
-caja(-d 1.0)
--bt cubic= El tipo de caja se define como cubica.
-6. Ahora llenamos la caja con solvente usando el siguiente comando:
-genbox − cp boxed.pdb − cs spc216.gro − o lyso s ol.pdb − p topol.top
-(2)
--cp= Nos dice que se utiliza la configuración de la prote ́ına que esta contenida en el archivo
+comando:  
+`editconf − f lyso.pdb − o boxed.pdb − c − d 1,0 − bt cubic`  
+(1)  
+-c= Esta opción centra la prote ́ına en la caja y la coloca al menos 1.0 nm del borde de la
+caja(-d 1.0)  
+-bt cubic= El tipo de caja se define como cubica.  
+6. Ahora llenamos la caja con solvente usando el siguiente comando:  
+genbox − cp boxed.pdb − cs spc216.gro − o lyso s ol.pdb − p topol.top  
+
+(2)-cp= Nos dice que se utiliza la configuración de la prote ́ına que esta contenida en el archivo
 boxed.pdb.
--cs= La configuraci ́
-on del solvente es spc216 la cual es un modelo genérico equilibrado de
-tres puntos de solvente.
+-cs= La configuración del solvente es spc216 la cual es un modelo genérico equilibrado de
+tres puntos de solvente.  
 7. El siguiente paso consiste en agregar iones al sistema, debido a que la prote ́ına tiene carga.
 En este caso la lysosima tiene una carga neta de +8e, pero el sustrato PRA tiene una carga
 de -4, por el momento yo supongo que me queda una carga neta de +4 por lo que debo
