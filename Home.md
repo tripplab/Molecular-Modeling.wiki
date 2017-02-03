@@ -29,20 +29,20 @@ ah ı se selecciona la mol ecula que corresponde a la enzima. Una vez que se sel
 
 8. Se recomienda guardar los datos que se generar en el submenu grid box que corresponde al tamaño de la caja y la orientacion de esta, se van a necesitar mas tarde. (X_center, y_Center, Z_center). Esta información se guarda en un archivo de configuración.
   
-receptor = 10712.pdbqt ## Enzyme  
-ligand = PRA_polar.pdbqt ##Substrate  
-out = out.pdbqt ## out file  
+`receptor = 10712.pdbqt ## Enzyme  `
+`ligand = PRA_polar.pdbqt ##Substrate`  
+`out = out.pdbqt ## out file  `
   
-center_x = 55.78  
-center_y = 48.973  
-center_z = 43.816  
+`center_x = 55.78  `
+`center_y = 48.973  `
+`center_z = 43.816  `
   
-size_x = 30  
-size_y = 30  
-size_z = 30  
+`size_x = 30  `
+`size_y = 30  `
+`size_z = 30  `
   
-exhaustiveness = 100  
-num_modes = 20  
+`exhaustiveness = 100  `
+`num_modes = 20  `
   
 9. Ahora vamos a trabajar con el sustrato, se abre el sustrato en formato pdb y se visualiza para estudiar que sea quımicamente coherente.  `File->readMolecule->mysubstrate`  
   
