@@ -1,29 +1,25 @@
 # Parametrización de un nuevo sustrato  
-Esta guıa se realizo con el proposito de presentar el procedimiento que se requiere para llevar
-a cabo la parametrizacion de compuestos que no se encuentra par ́ametrizados en el campo de
-fuerza de Charmm que fue el seleccionado para trabajar en este proyecto. Se utilizo la versi ́on
-4.6.3 de gromacs y el servidor swissparam para generar la topolog ́ıa de las mol ́eculas nuevas. A
-continuaci ́
-on se presenta el procedimiento en una serie de puntos.
-1.
-Gu ́ıa 1
-1. En primer lugar, usando esta metodolog ́ıa se requiere una estructura que se encuentra
-par ́
-ametrizada dentro del campo de fuerza de Charmm, la estructura debe estar en formato
-pdb. Si la mol ́ecula esta cristalizada se deben retirar los residuos de “HOH”, enseguida
-usamos el siguiente comando
-pdb2gmx − f 1AKI.pdb − water spce − o lyso.pdb
-pdb2gmx.- Este programa lee un archivo .pdb o .gro, despu ́es lee archivos de base de datos,
-agrega hidr ́
-ogenos a la mol ́ecula y genera coordenadas en gromacs, opcionalmente en .pdb
-y una topolog ́ıa en formato gromacs. Estos archivos pueden ser usados posteriormente para
-generar un archivo de entrada de una din ́amica.
--f= indica que se tiene que procesar un input, en este caso el .pdb.
--o= nos indica que va a generar un archivo de salida en este caso en .pdb, aunque tambi ́en
+Esta guía se realizo con el propósito de presentar el procedimiento que se requiere para llevar
+a cabo la parametrización de compuestos que no se encuentra parametrizados en el campo de
+fuerza de Charmm que fue el seleccionado para trabajar en este proyecto. Se utilizo la versión
+4.6.3 de gromacs y el servidor swissparam para generar la topología de las moléculas nuevas. A
+continuación se presenta el procedimiento en una serie de puntos.  
+1.Guía 1  
+1. En primer lugar, usando esta metodología se requiere una estructura que se encuentra
+parametrizada dentro del campo de fuerza de Charmm, la estructura debe estar en formato
+pdb. Si la molécula esta cristalizada se deben retirar los residuos de “HOH”, enseguida
+usamos el siguiente comando pdb2gmx − f 1AKI.pdb − water spce − o lyso.pdb
+pdb2gmx.- Este programa lee un archivo .pdb o .gro, después lee archivos de base de datos,
+agrega hidrógenos a la molécula y genera coordenadas en gromacs, opcionalmente en .pdb
+y una topología en formato gromacs. Estos archivos pueden ser usados posteriormente para
+generar un archivo de entrada de una dinámica.  
+  
+`-f=` indica que se tiene que procesar un input, en este caso el .pdb.  
+`-o=` nos indica que va a generar un archivo de salida en este caso en .pdb, aunque también
 lo puede generar en .gro.
 -water= Nos indica el tipo de modelo de solvente que se va a utilizar, en este caso fue el
 modelo spce.
-2. Posteriormente se tiene que conseguir la estructura en formato .pdb de la mol ́ecula que
+2. Posteriormente se tiene que conseguir la estructura en formato .pdb de la molécula que
 se quiere par ́
 ametrizar, en este caso se utilizo la estructura que se consigue utilizando la
 aplicaci ́
@@ -40,7 +36,7 @@ en la parte de arriba en la secci ́
 on de include forcefield parameters, agregamos el archivo
 PRA.itp, y en la secci ́
 on de abajo antes de include water topology, incluimos el archivos
-PRA2.itp que solo contiene las positions restrains. Finalmente en el secci ́on molecules agre-
+PRA2.itp que solo contiene las positions restrains. Finalmente en el sección molecules agre-
 gamos el nombre PRA.
 5. En este paso definimos la caja, la cual va a ser llenada con solvente. Se utiliza el siguiente
 comando:
@@ -53,19 +49,19 @@ caja(-d 1.0)
 6. Ahora llenamos la caja con solvente usando el siguiente comando:
 genbox − cp boxed.pdb − cs spc216.gro − o lyso s ol.pdb − p topol.top
 (2)
--cp= Nos dice que se utiliza la configuraci ́on de la prote ́ına que esta contenida en el archivo
+-cp= Nos dice que se utiliza la configuración de la prote ́ına que esta contenida en el archivo
 boxed.pdb.
 -cs= La configuraci ́
-on del solvente es spc216 la cual es un modelo gen ́erico equilibrado de
+on del solvente es spc216 la cual es un modelo genérico equilibrado de
 tres puntos de solvente.
 7. El siguiente paso consiste en agregar iones al sistema, debido a que la prote ́ına tiene carga.
 En este caso la lysosima tiene una carga neta de +8e, pero el sustrato PRA tiene una carga
 de -4, por el momento yo supongo que me queda una carga neta de +4 por lo que debo
 agregar cuatro iones con carga negativa para estabilizar la carga del sistema. Para agregar
-los iones se tiene que generar una archivo con extensi ́on .tpr(Se debe tener cuidado que en
-el archivo topol.top coincidan la mol ́ecula de que se tiene en la secci ́on donde se nombran
+los iones se tiene que generar una archivo con extensión .tpr(Se debe tener cuidado que en
+el archivo topol.top coincidan la molécula de que se tiene en la sección donde se nombran
 en la secci ́
-on de mol ́eculas y el archivo .itp y se utiliza el siguiente comando:
+on de moléculas y el archivo .itp y se utiliza el siguiente comando:
 grompp − f ions.mdp − c lyso s ol.pdb − p topol.top − o ions.tpr − maxwarn 32
 -maxwarn= Es un comando que funciona para permitir un n ́
 umero de advertencias posibles
@@ -76,24 +72,24 @@ siguiente comando:
 genion − s ions.tpr − o lyso s olv i ons.pdb − p topol.top − pname N A − nname CL − nn 4
 (3)
 -s= Nos indica que utiliza el archivo .tpr como input
--p= Procesa la topolog ́ıa (-p) para reflejar la remoci ́on de mol ́eculas de agua y adici ́on de
+-p= Procesa la topolog ́ıa (-p) para reflejar la remoción de moléculas de agua y adición de
 iones.
 -pname y -nname= Define los nombres de los iones tanto positivos como negativos.
-9. Ahora ya tenemos un sistema solvatado con carga neutral, antes de iniciar la din ́amica de-
+9. Ahora ya tenemos un sistema solvatado con carga neutral, antes de iniciar la dinámica de-
 bemos asegurarnos que el sistema no tiene conflictos estericos o una geometr ́ıa inapropiada.
-La estructura se relaja a trav ́es de un proceso de minimizaci ́on de energ ́ıa. Tenemos que
+La estructura se relaja a través de un proceso de minimización de energ ́ıa. Tenemos que
 generar un archivo .tpr utilizando el siguiente comando:
 grompp − f minim.mdp − c 1AKI s olv i ons.gro − p topol.top − o em.tpr
 (4)
 y se corre con el comando:
 mdrun − v − def f nm em.tpr
 (5)
--v= Este comando sirve para ver que pasa en cada paso del c ́alculo.
+-v= Este comando sirve para ver que pasa en cada paso del cálculo.
 10. La minimizaci ́
 on de la energ ́ıa asegura que tenemos un estructura inicial razonable, en
-t ́erminos de la orientaci ́
-on de la geometr ́ıa y solvente. Para llevar a cabo una din ́amica
-real debemos equilibrar el solvente y los iones alrededor de la prote ́ına. La din ́amica no se
+términos de la orientaci ́
+on de la geometr ́ıa y solvente. Para llevar a cabo una dinámica
+real debemos equilibrar el solvente y los iones alrededor de la prote ́ına. La dinámica no se
 puede llevar a cabo en este momento ya que el sistema puede colapsar, esto se debe a que
 el solvente esta optimizado con el mismo y no necesariamente con el soluto. El proceso de
 equilibrar el sistema se lleva a cabo en dos fases. La primera se conduce bajo un ensamble
