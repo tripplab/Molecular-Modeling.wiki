@@ -1,1 +1,1 @@
-http://tripplab.com 2017
+copyright 2017 http://tripplab.com
