@@ -1,7 +1,3 @@
-Aquí puedes encontrar los procedimientos utilizados para modelar el complejo enzima-sustrato  
-*[Docking](Docking-proteina-sustrato)  
-*[Parametrización del sustrato](Parametrización-de-Sustrato)  
-
 # Modelado de la Enzima
 input: secuencia de amino ácidos
 
@@ -14,6 +10,9 @@ output: estructura terciaria y potencial
 
 ## Generación de valores para los parámetros del potencial: Cargas + LJ
 
+
+***
+
 # Modelado del Sustrato
 input: estructura química
 
@@ -23,4 +22,32 @@ output: estructura terciaria y potencial
 ## Minimización estructural: _ab initio_
 
 ## Generación de valores para los parámetros del potencial: Cargas + LJ
+[Parametrización del sustrato](Parametrización-de-Sustrato)
 
+
+***
+
+# Modelado del complejo Enzima-Sustrato
+input: estructuras tridimensionales independientes
+
+output: estructura tridimensional del complejo en solución
+## Acoplamiento Molecular [Docking](Docking-proteina-sustrato)
+
+## Energía Libre de Afinidad
+
+## Construcción del sistema complejo Enzima-Sustrato en solución
+
+
+***
+
+# Dinámica Molecular del complejo Enzima-Sustrato en solución
+input: estructura tridimensional del complejo en solución
+
+output: trayectoria de Dinámica Molecular
+## Minimización
+
+## Equilibración NVT
+
+## Equilibración NPT
+
+## Producción
