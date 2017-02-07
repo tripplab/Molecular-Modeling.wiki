@@ -1,4 +1,10 @@
-# bmd ENZYME - SUBSTRATE MOLECULAR MODELING AND DYNAMICS
+#ENZYME - SUBSTRATE MOLECULAR MODELING AND DYNAMICS
+Juan Julián Santoyo-Flores, Mónica Noemí Jiménez-García and Mauricio Carrillo-Tripp
+
+BioMolecular Diversity Laboratory ([bmd](http://tripplab.com))
+
+CINVESTAV, México
+
 ![Molecular Modeling Protocol](http://tripplab.com/img/MM_protocol.png)
 
 ## 1. Modelado del Sustrato
