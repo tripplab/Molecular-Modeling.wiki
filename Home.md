@@ -1,4 +1,4 @@
-#ENZYME - SUBSTRATE MOLECULAR MODELING AND DYNAMICS
+#ENZYME-SUBSTRATE MOLECULAR MODELING AND DYNAMICS PROTOCOL
 Juan Julián Santoyo-Flores, Mónica Noemí Jiménez-García and Mauricio Carrillo-Tripp
 
 BioMolecular Diversity Laboratory ([bmd](http://tripplab.com))
