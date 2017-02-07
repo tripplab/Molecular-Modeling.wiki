@@ -1,9 +1,9 @@
 # bmd ENZYME - SUBSTRATE MOLECULAR MODELING AND DYNAMICS
 ![Molecular Modeling Protocol](http://tripplab.com/img/MM_protocol.png)
 # 1. Modelado del Sustrato
-input: estructura química
+**input**: estructura química
 
-output: estructura terciaria y potencial
+**output**: estructura terciaria y potencial
 ## 1.a Estructura tridimensional: 2D a 3D
 
 ## 1.b Minimización estructural: _ab initio_
@@ -15,9 +15,9 @@ output: estructura terciaria y potencial
 ***
 
 # 2. Modelado de la Enzima
-input: secuencia de amino ácidos
+**input**: secuencia de amino ácidos
 
-output: estructura terciaria y potencial
+**output**: estructura terciaria y potencial
 ## 2.a por _Homología_
 
 ## 2.b _de novo_
@@ -30,9 +30,9 @@ output: estructura terciaria y potencial
 ***
 
 # 3. Modelado del complejo Enzima-Sustrato
-input: estructuras tridimensionales independientes
+**input**: estructuras tridimensionales independientes
 
-output: estructura tridimensional del complejo
+**output**: estructura tridimensional del complejo
 ## 3.a Acoplamiento Molecular [Docking](Docking-proteina-sustrato)
 
 ## 3.b Energía Libre de Afinidad
@@ -40,9 +40,9 @@ output: estructura tridimensional del complejo
 ***
 
 # 4. Construcción del sistema complejo Enzima-Sustrato en solución
-input: estructura tridimensional del complejo
+**input**: estructura tridimensional del complejo
 
-output: estructura tridimensional del complejo en solución equilibrado termodinámicamente
+**output**: estructura tridimensional del complejo en solución equilibrado termodinámicamente
 ## 4.a Solvatación
 
 ## 4.b Neutralización (iones - sal)
@@ -56,9 +56,9 @@ output: estructura tridimensional del complejo en solución equilibrado termodin
 ***
 
 # 5. Dinámica Molecular del complejo Enzima-Sustrato y Análisis termodinámico
-input: estructura tridimensional del complejo en solución
+**input**: estructura tridimensional del complejo en solución
 
-output: trayectoria de Dinámica Molecular
+**output**: trayectoria de Dinámica Molecular
 ## 5.a Producción
 
 ## 5.b Análisis estructural
