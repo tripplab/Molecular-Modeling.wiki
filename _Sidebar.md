@@ -6,6 +6,11 @@
 
 **2. Modelado de la Enzima**
 
+ * 2.a [Homología]()
+ * 2.b [_de novo_]()
+ * 2.c [_loops_]()
+ * 2.d [Parametrización]()
+
 **3. Modelado del complejo Enzima-Sustrato**
 
 **4. Construcción del sistema complejo Enzima-Sustrato en solución**
