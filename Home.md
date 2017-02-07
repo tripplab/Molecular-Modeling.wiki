@@ -4,11 +4,11 @@
 **input**: estructura química
 
 **output**: estructura terciaria y potencial
-## 1.a Estructura tridimensional: 2D a 3D
+## 1.a [Estructura tridimensional: 2D a 3D](https://github.com/tripplab/Molecular-Modeling/wiki/1.a-Estructura-tridimensional:-2D-a-3D)
 
-## 1.b Minimización estructural: _ab initio_
+## 1.b [Minimización estructural: _ab initio_](https://github.com/tripplab/Molecular-Modeling/wiki/1.b-Minimizaci%C3%B3n-estructural:-ab-initio)
 
-## 1.c Generación de valores para los parámetros del potencial: Cargas + LJ
+## 1.c [Generación de valores para los parámetros del potencial: Cargas + LJ](https://github.com/tripplab/Molecular-Modeling/wiki/1.c-Generaci%C3%B3n-de-valores-para-los-par%C3%A1metros-del-potencial:-Cargas---LJ)
 [Parametrización del sustrato](Parametrización-de-Sustrato)
 
 
