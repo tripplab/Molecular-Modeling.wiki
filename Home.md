@@ -33,9 +33,9 @@
 **input**: estructuras tridimensionales independientes
 
 **output**: estructura tridimensional del complejo
-## 3.a Acoplamiento Molecular [Docking](Docking-proteina-sustrato)
+## 3.a [Acoplamiento Molecular (Docking)](Docking-proteina-sustrato)
 
-## 3.b Energía Libre de Afinidad
+## 3.b [Energía Libre de Afinidad](https://github.com/tripplab/Molecular-Modeling/wiki/3.b-Energ%C3%ADa-Libre-de-Afinidad)
 
 ***
 
