@@ -1,8 +1,8 @@
 **1. Modelado del Sustrato**
 
- * 1.a 2D a 3D
- * 1.b Minimización estructural
- * 1.c Parametrización
+ * 1.a [2D a 3D](https://github.com/tripplab/Molecular-Modeling/wiki/1.a-Estructura-tridimensional:-2D-a-3D)
+ * 1.b [Minimización estructural](https://github.com/tripplab/Molecular-Modeling/wiki/1.b-Minimizaci%C3%B3n-estructural:-ab-initio)
+ * 1.c [Parametrización](https://github.com/tripplab/Molecular-Modeling/wiki/1.c-Generaci%C3%B3n-de-valores-para-los-par%C3%A1metros-del-potencial:-Cargas---LJ)
 
 **2. Modelado de la Enzima**
 
