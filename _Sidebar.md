@@ -13,6 +13,9 @@
 
 **3. Modelado del complejo Enzima-Sustrato**
 
+ * 3.a [Docking](https://github.com/tripplab/Molecular-Modeling/wiki/3.a-Acoplamiento-Molecular-(Docking))
+ * 3.b [Afinidad](https://github.com/tripplab/Molecular-Modeling/wiki/3.b-Energ%C3%ADa-Libre-de-Afinidad)
+
 **4. Construcción del sistema complejo Enzima-Sustrato en solución**
 
 **5. Dinámica Molecular del complejo Enzima-Sustrato y Análisis termodinámico**
