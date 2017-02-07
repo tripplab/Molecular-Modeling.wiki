@@ -1,10 +1,8 @@
 **1. Modelado del Sustrato**
 
- 1.a Estructura tridimensional: 2D a 3D
-
- 1.b Minimización estructural: ab initio
-
- 1.c Generación de valores para los parámetros del potencial: Cargas + LJ
+ * 1.a 2D a 3D
+ * 1.b Minimización estructural
+ * 1.c Parametrización
 
 **2. Modelado de la Enzima**
 
