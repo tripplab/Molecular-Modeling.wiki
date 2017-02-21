@@ -8,6 +8,7 @@ You will need (or similar):
 * [GAMESS] (http://www.msg.chem.iastate.edu/GAMESS/)
 * [Autodock vina] (http://vina.scripps.edu/)
 * [Autodock Tools] (http://mgltools.scripps.edu/)
+* [Discovery Studio] (http://accelrys.com/products/collaborative-science/biovia-discovery-studio/)
 
 This wiki copyright 2017 http://tripplab.com
 
