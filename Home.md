@@ -5,7 +5,7 @@ BioMolecular Diversity Laboratory ([bmd](http://tripplab.com))
 
 CINVESTAV, México
 
-![Molecular Modeling Protocol](http://tripplab.com/img/MM_protocol.png)
+![Molecular Modeling Protocol](http://tripplab.com/web_2017/img/MM_protocol.png)
 
 ## 1. Modelado del Sustrato
 **input**: estructura química
